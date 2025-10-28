@@ -23,3 +23,8 @@
 # for i in range(len(word)):
 #     rev = rev + word[i]
 # print("Reversed:", word[::-1])
+
+# lst = [10, 20, 30, 40, 50]
+# for i in lst:
+#     if i % 2 == 0:
+#         print(i)
